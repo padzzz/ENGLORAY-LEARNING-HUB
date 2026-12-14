@@ -13,3 +13,7 @@ dist/
 .vscode/
 .idea/
 .DS_Store
+
+# Local backup and submission files
+*.backup
+ENGLORAY-LEARNING-HUB-source.zip

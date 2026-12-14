@@ -3,7 +3,8 @@ import { useEffect, useState } from 'react';
 import { getEnrolledCourses } from '../services/api';
 import Lessons from './Lessons';
 
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api';
 
 function CourseDetails({ courseId, onBack, user }) {
   const [course, setCourse] = useState(null);
